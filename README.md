@@ -29,21 +29,9 @@ Java와 Spring Boot를 중심으로 백엔드 개발 역량을 쌓아가고 있�
 - Kubernetes
 - Linux
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 1. SteamRank
-개인 프로젝트 | 개발 진행 중
-
-Steam API를 활용한 게임 리뷰 및 랭킹 서비스
-
-- Steam API 연동 및 게임 리뷰 데이터 조회
-- Spring Boot 기반 REST API 구현
-- MySQL을 활용한 게임 데이터 저장 및 관리
-- API와 데이터베이스를 연동한 데이터 조회 기능 구현
-
-Repository: [SteamRank](https://github.com/Woong0405/steamrank)
-
-### 2. 냉털잇 (Naengtureat)
+### 1. 냉털잇 (Naengtureat)
 팀 프로젝트 | 풀스택 개발
 
 냉장고 식재료를 기반으로 레시피를 추천하는 서비스
@@ -56,7 +44,7 @@ Repository: [SteamRank](https://github.com/Woong0405/steamrank)
 
 Repository: [Naengtureat](https://github.com/shinhan-Naengtureat/Naengtureat)
 
-### 3. JOLLERY
+### 2. JOLLERY
 팀 프로젝트 | 풀스택 개발
 
 지속가능한 졸업작품 거래 플랫폼
@@ -66,6 +54,20 @@ Repository: [Naengtureat](https://github.com/shinhan-Naengtureat/Naengtureat)
 - JSP, JSTL, JavaScript 기반 화면 구현
 - AJAX를 활용한 비동기 통신
 - JWT 및 BCrypt를 활용한 인증 기능 구현
+
+Repository: [JOLLERY](https://github.com/shinhan-Jollery/Jollery_Release)
+
+### 3. SteamRank
+개인 프로젝트 | 개발 진행 중
+
+Steam API를 활용한 게임 리뷰 및 랭킹 서비스
+
+- Steam API 연동 및 게임 리뷰 데이터 조회
+- Spring Boot 기반 REST API 구현
+- MySQL을 활용한 게임 데이터 저장 및 관리
+- API와 데이터베이스를 연동한 데이터 조회 기능 구현
+
+Repository: [SteamRank](https://github.com/Woong0405/steamrank)
 
 ### 4. 자율주행 휠체어
 캡스톤 디자인 프로젝트
