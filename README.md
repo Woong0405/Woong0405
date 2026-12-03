@@ -44,7 +44,7 @@ Steam API를 활용한 게임 리뷰 및 랭킹 서비스
 Repository: [SteamRank](https://github.com/Woong0405/steamrank)
 
 ### 2. 냉털잇 (Naengtureat)
-팀 프로젝트 | 백엔드 개발
+팀 프로젝트 | 풀스택 개발
 
 냉장고 식재료를 기반으로 레시피를 추천하는 서비스
 
@@ -57,7 +57,7 @@ Repository: [SteamRank](https://github.com/Woong0405/steamrank)
 Repository: [Naengtureat](https://github.com/shinhan-Naengtureat/Naengtureat)
 
 ### 3. JOLLERY
-졸업 프로젝트
+팀 프로젝트 | 풀스택 개발
 
 지속가능한 졸업작품 거래 플랫폼
 
